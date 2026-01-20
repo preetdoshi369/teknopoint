@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Webpage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>Tekno Point</h1>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Front-End Developer</h2>
+    <p>Building clean and responsive web interfaces.</p>
+    <button id="actionBtn">Click Me</button>
+    <p id="message"></p>
+  </section>
+
+  <!-- FORM SECTION -->
+  <section class="form-section">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" novalidate>
+
+      <div class="form-group">
+        <label>
+          Name <span class="required">*</span>
+        </label>
+        <input type="text" id="name" placeholder="Your Name" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>
+          Email <span class="required">*</span>
+        </label>
+        <input type="email" id="email" placeholder="Your Email" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="messageInput" placeholder="Your Message"></textarea>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Submit</button>
+      <p id="successMsg"></p>
+    </form>
+  </section>
+
+  <section class="cards">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Tekno Point</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
